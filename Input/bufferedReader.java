@@ -13,5 +13,7 @@ public class bufferedReader {
         int age = Integer.parseInt(r.readLine());
 
         System.out.println("Name: " + name + ", Age: " + age);
+
+        r.close();
     }
 }

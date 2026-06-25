@@ -10,5 +10,7 @@ public class StringBufferDemo {
         sb.insert(0, "Java");
         String str = sb.toString();
         System.out.println(str);
+        sb.setLength(20);
+        sb.ensureCapacity(100);
     }
 }
